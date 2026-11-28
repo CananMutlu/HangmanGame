@@ -3,6 +3,11 @@
 A classic **Hangman** word-guessing game built with **C# Windows Forms** (.NET Framework 4.7.2).
 A random word is chosen along with a hint, and the player guesses it one letter at a time before the hangman drawing is completed.
 
+## 📸 Screenshots
+| Start Screen | Game Screen |
+|:---:|:---:|
+| ![Start screen](screenshots/start-screen.png) | ![Game screen](screenshots/game-screen.png) |
+
 ## ✨ Features
 - Random word selection with a **hint** and the **word length** shown
 - Letter-by-letter guessing with input validation (single letters only, no repeated guesses)
@@ -32,6 +37,7 @@ HangmanGame/
 ├── FormGame.cs          # Game logic (words, guesses, score)
 ├── images/              # Hangman stages (0.jpg – 9.jpg)
 └── Properties/
+screenshots/             # README images
 ```
 
 ## ➕ Adding Words

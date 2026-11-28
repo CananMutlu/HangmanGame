@@ -15,8 +15,16 @@ namespace HangmanGame
             ("kalem", "Yazmak için kullanılan ince uzun nesne."),
             ("bulut", "Gökyüzünde beyaz, pamuk gibi şey."),
             ("yazılım", "Donanımı yöneten görünmeyen zekâ."),
-            ("winston", "marka"),
-        
+            ("kitap", "Sayfalardan oluşan, okumak için kullanılan nesne."),
+            ("gitar", "Telli bir müzik aleti."),
+            ("penguen", "Uçamayan, buzullarda yaşayan bir kuş."),
+            ("zürafa", "Boynu en uzun olan hayvan."),
+            ("şemsiye", "Yağmurdan korunmak için açılan eşya."),
+            ("klavye", "Bilgisayara yazı yazmak için kullanılır."),
+            ("gökkuşağı", "Yağmurdan sonra gökyüzünde görülen renkli yay."),
+            ("kütüphane", "Kitapların toplu bulunduğu yer."),
+            ("dondurma", "Yazın sevilen soğuk tatlı."),
+            ("astronot", "Uzaya giden kişi."),
         };
 
         private string secilenKelime;

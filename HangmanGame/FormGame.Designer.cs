@@ -135,7 +135,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(175, 34);
             this.label1.TabIndex = 9;
-            this.label1.Text = "HANDMAN";
+            this.label1.Text = "HANGMAN";
             // 
             // FormGame
             // 
@@ -154,7 +154,7 @@
             this.Controls.Add(this.lblHint);
             this.Controls.Add(this.lblWordDisplay);
             this.Name = "FormGame";
-            this.Text = "FormGame";
+            this.Text = "Hangman";
             this.Load += new System.EventHandler(this.FormGame_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picHangman)).EndInit();
             this.ResumeLayout(false);
